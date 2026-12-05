@@ -114,10 +114,10 @@ TryAgain:
             curChar = NextChar();
             // It is a line comment "//" when two '/' found.
             if (token.kind == TK_DIV && curChar == '/') {
-                // skip the comments between "//" and '\n'
+                // skip the comments between "//" and '\n' (or the end of file)
                 do {
                     curChar = NextChar();
-                } while (curChar != '\n');
+                } while (curChar != '\n' && curChar != SCC_EOF);
                 goto TryAgain;
             }
         } else {
