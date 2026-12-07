@@ -35,13 +35,14 @@ It means:
 ## Versions in Other Languages
 
 This repository contains the original, handwritten C version.
-Based on it, we used AI to automatically generate C++, Python, and Rust versions:
+Based on it, we used AI to automatically generate C++, Python, Rust, and Java versions:
 
 | Language | Repository |
 | :------- | :--------- |
 | C++      | [COMP9024-CPP](https://github.com/sheisc/COMP9024-CPP) |
 | Python   | [COMP9024-Python](https://github.com/sheisc/COMP9024-Python) |
 | Rust     | [COMP9024-Rust](https://github.com/sheisc/COMP9024-Rust) |
+| Java     | [COMP9024-Java](https://github.com/sheisc/COMP9024-Java) |
 
 Each has the same directory layout as this repository, so every project here has a counterpart at the same path.
 The C version remains the reference; code snippets in the READMEs of the generated versions may still show the original C code.
